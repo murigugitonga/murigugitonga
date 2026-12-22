@@ -1,23 +1,23 @@
 
-# Hola! Welcome to my Github account.
+# Hi, I'm Charles.
 
 I like building things. Sometimes I build things to solve problems, sometimes (most of the times) I build for the pure thrill of coming up with something from nothing.
 
 ## Tech Stack
 <p align="center">
   <img src="https://img.shields.io/badge/Styling-TailwindCSS-38b2ac?logo=tailwind-css&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Frontend-Vue.js-42b883?logo=vue.js&logoColor=white&style=for-the-badge" />
+  <!-- <img src="https://img.shields.io/badge/Frontend-Vue.js-42b883?logo=vue.js&logoColor=white&style=for-the-badge" /> -->
   <img src="https://img.shields.io/badge/Frontend-React.js-42b883?logo=react-js&logoColor=white&style=for-the-badge" />
   <img src="https://img.shields.io/badge/Backend-Node.Js-fb503b?logo=node-js&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white&style=for-the-badge" />
-   <img src="https://img.shields.io/badge/Database-MySQL-4479a1?logo=mysql&logoColor=white&style=for-the-badge" />
+  <!-- <img src="https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white&style=for-the-badge" /> -->
+   <!-- <img src="https://img.shields.io/badge/Database-MySQL-4479a1?logo=mysql&logoColor=white&style=for-the-badge" /> -->
   <img src="https://img.shields.io/badge/Database-MongoDB-4479a1?logo=mongodb&logoColor=white&style=for-the-badge" />
 </p>
 
 ## My Websites.
 
-- [**Official website**](https://murigugitonga.github.io) -> React + Tailwind + Vite
-- [**AI infrastructure website**](https://murigu.pages.dev) → React + Typescript + TailwindCSS
+- [**Official website**](https://murigugitonga.github.io)
+- [**AI infra portfolio**](https://murigu.pages.dev)
 
 
 ## Connect With Me
