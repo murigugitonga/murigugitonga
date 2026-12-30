@@ -16,7 +16,7 @@ Platform & Full-stack Engineer building **AI Orchestration pipelines**, **contai
 * **[face-uav](https://github.com/murigugitonga/)** - Software-defined command architecture for real-time, multi-domain data ingestion and classification.
 
 ---
-[website](https://murigu.pages.dev) . [LinkedIn](https://linkedin/in/Charlesgitonga) . [X](https://x.com/Imurigugitonga)
+[Website](https://murigu.pages.dev) . [LinkedIn](https://linkedin/in/Charlesgitonga) . [X](https://x.com/Imurigugitonga)
 
 
 
