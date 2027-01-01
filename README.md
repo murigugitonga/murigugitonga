@@ -7,7 +7,7 @@ Platform & Full-stack Engineer building **AI Orchestration pipelines**, **contai
 | :--- | :--- |
 | **AI & Platform Infra** | Typescript, Python, FastAPI, MCP Servers & Clients, RAG pipelines, LLM Orchestration, Docker, Kubernetes |
 | **Data & Databases** | MongoDB, PostgreSQL, ChromaDB | IndexedDB |
-| **Systems & Edge** |  C++, Multi-Sensor Data Fusion, ARM64/AMD64 Gateways, Software-Defined C2 |
+| **Systems & Edge** |  C++, Multi-Sensor Data Fusion, Software-Defined C2 |
 | **Full-Stack Web** | Typescript, Tailwind CSS, React, Node.js, Express |
 
 #### Selected Work
