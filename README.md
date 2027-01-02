@@ -10,10 +10,10 @@ Platform & Full-stack Engineer building **AI Orchestration pipelines**, **contai
 | **Systems & Edge** |  C++, Multi-Sensor Data Fusion, Software-Defined C2 |
 | **Full-Stack Web** | Typescript, Tailwind CSS, React, Node.js, Express |
 
-#### Selected Work
+## Selected Work
 * **[mongoDB-mcp-server](https://github.com/murigugitonga/mongodb-mcp-server)** - Model Context Protocol (MCP) server enabling secure structured database querying, schema inspection and agentic tool execution over MongoDB.
-* **[edge-telemetry-gateway](https://github.com/murigugitonga/edge-telemetry-gateway)** - Lightweight, containerized telemetry gateway engineered for resource constrained ARM64/AMD64 edge nodes.
-* **[face-uav](https://github.com/murigugitonga/)** - Software-defined command architecture for real-time, multi-domain data ingestion and classification.
+* **[edge-telemetry-gateway](https://github.com/murigugitonga/edge_telemetry_gateway)** - Lightweight, containerized telemetry gateway engineered for resource constrained ARM64/AMD64 edge nodes.
+* **[face-uav](https://github.com/murigugitonga/FACE_UAV)** - Software-defined command architecture for real-time, multi-domain data ingestion and classification.
 
 ---
 [Website](https://murigu.pages.dev) . [LinkedIn](https://linkedin/in/Charlesgitonga) . [X](https://x.com/Imurigugitonga)
